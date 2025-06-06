@@ -14,4 +14,6 @@ irm https://aizaozao.com/accelerate.php/https://raw.githubusercontent.com/yuaoti
 
 DELETE FROM ItemTable WHERE key LIKE '%augment%'
 
+C:\Users\admin\AppData\Roaming\Code\User\globalStorage
+
 3、更换账号
