@@ -12,4 +12,6 @@ irm https://aizaozao.com/accelerate.php/https://raw.githubusercontent.com/yuaoti
 2、清除vscode数据库
 ![image](https://github.com/user-attachments/assets/9220cb72-356a-4609-b395-af61280b7f7c)
 
+DELETE FROM ItemTable WHERE key LIKE '%augment%'
+
 3、更换账号
